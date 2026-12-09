@@ -15,7 +15,7 @@ logging.basicConfig(filename=LOG_FILE, level=logging.DEBUG,
                     format='%(asctime)s - %(levelname)s - %(message)s')
 
 # Simulated database
-users = {"admin": "d3adb33f_unknown_hash"}
+users = {"admin@iron-sight.onion": "d3adb33f_unknown_hash"}
 reset_tokens = {}
 
 @app.route('/')
@@ -28,7 +28,7 @@ def login():
         username = request.form.get('username')
         password = request.form.get('password')
         
-        if username == 'admin' and password == users['admin']:
+        if username == 'admin@iron-sight.onion' and password == users['admin@iron-sight.onion']:
             session['logged_in'] = True
             return redirect(url_for('dashboard'))
         else:

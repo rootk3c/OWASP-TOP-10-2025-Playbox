@@ -4,6 +4,16 @@
 
 ---
 
+> [!IMPORTANT]
+> ## 🔍 White-Box Challenges — Read This First!
+> **Challenge A03** and **Challenge A07** are **white-box challenges**.
+>
+> 📜 They require **source code review** to solve. Black-box testing alone won't be enough — dig into the code inside `challenges/` to find the vulnerability.
+>
+> 🚫 **DON'T CHEAT.** Looking for the flags directly only robs you of the learning — a flag you didn't earn is worth nothing. 🏴
+
+---
+
 # 📖 Overview
 
 OWASP TOP 10 2025 PLAYBOX is a hands-on playground containing intentionally vulnerable applications and scenarios designed for:
